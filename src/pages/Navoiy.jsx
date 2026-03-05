@@ -169,4 +169,4 @@ export default function Navoiy() {
 
     </div>
   );
-}
+};
